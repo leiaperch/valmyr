@@ -1,0 +1,41 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Bb]uilds/
+.utmp/
+*.csproj
+*.sln
+*.slnx
+*.pdb
+.vs/
+.vscode/
+.idea/
+
+# Applications construites
+/Application/
+*.apk
+*.aab
+*.lnk
+
+# Clés et sessions
+.env
+.env.*
+*.jks
+*.keystore
+.vercel/
+
+# Fichiers recréés
+node_modules/
+__pycache__/
+*.pyc
+*.blend1
+
+# Cuissons intermédiaires du décor (Source/decor/cuire*.sh)
+*.cuit.vmsh
+*.reference.vmsh
+
+# Essais de cuisson
+Jeu/Source/decor/sortie/*_essai/

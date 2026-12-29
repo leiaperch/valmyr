@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_Project/Scenes/Auberge.unity
+    guid: 1126455106d718f4ab80fe70192fb994
+  - enabled: 1
+    path: Assets/_Project/Scenes/Pic.unity
+    guid: 6116fc76b498c404f808a49971e0cbd7
+  - enabled: 1
+    path: Assets/_Project/Scenes/Abbaye.unity
+    guid: 630c5c87dc0366840b437ee640ceb480
+  - enabled: 1
+    path: Assets/_Project/Scenes/Brume.unity
+    guid: 0f35f2159271e4a448b1f2d3546875e0
+  - enabled: 1
+    path: Assets/_Project/Scenes/Paludes.unity
+    guid: d9347a7a62defc045a69e0f2ead03d29
+  - enabled: 1
+    path: Assets/_Project/Scenes/Faubourgs.unity
+    guid: ebcd66c53b65c47438b22de01268d9c3
+  - enabled: 1
+    path: Assets/_Project/Scenes/Cimetiere.unity
+    guid: d2bbe7cf2b9dbfb4e84069ae5add46a3
+  - enabled: 1
+    path: Assets/_Project/Scenes/Suies.unity
+    guid: 1bda4c03ef944934bb767364e2b8a79f
+  - enabled: 1
+    path: Assets/_Project/Scenes/Mechanarium.unity
+    guid: 97899b0d2fbc05b449879f1a65fc6565
+  - enabled: 1
+    path: Assets/_Project/Scenes/Ossarium.unity
+    guid: fc92e3b1041f68849a3819c13bc9ecee
+  - enabled: 1
+    path: Assets/_Project/Scenes/Levant.unity
+    guid: b8c8fdb3b56ac1040b211a227d8457c8
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0

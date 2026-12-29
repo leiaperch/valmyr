@@ -1,0 +1,11 @@
+* text=auto
+*.sh text eol=lf
+*.vmsh binary
+*.npz binary
+*.npy binary
+*.vper binary
+*.bytes binary
+*.glb binary
+*.fbx binary
+*.blend binary
+brume.vmsh filter=lfs diff=lfs merge=lfs -text
