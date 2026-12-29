@@ -1,0 +1,542 @@
+{
+ "dialogues": [
+  {
+   "id": "soeur",
+   "qui": "La sœur",
+   "invite": "Parler à la sœur",
+   "debut": "accueil",
+   "retour": "retour",
+   "repliques": [
+    {
+     "id": "accueil",
+     "texte": "Approchez, il reste de l'eau, mais elle n'est plus très fraîche.",
+     "reponses": [
+      {
+       "texte": "Je cherche une femme et un petit garçon.",
+       "vers": "famille",
+       "choix": "",
+       "si": ""
+      },
+      {
+       "texte": "Vous êtes toute seule ici ?",
+       "vers": "seule",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "seule",
+     "texte": "Il y avait une autre sœur, qui sonnait le matin, et je ne l'entends plus. Je me suis assise le temps de reprendre mon souffle, et je crois bien que je ne me suis pas relevée.",
+     "reponses": [
+      {
+       "texte": "Je cherche une femme et un petit garçon.",
+       "vers": "famille",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "famille",
+     "texte": "Il en est venu une de la Souche, avec un petit qui ne lâchait pas sa jupe. Ils ont attendu le père deux jours, il devait être juste derrière eux. À chaque repas, le petit lui gardait son bol.",
+     "reponses": [
+      {
+       "texte": "C'est moi qu'ils attendaient.",
+       "vers": "pere",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "pere",
+     "texte": "C'était donc vous. Elle vous a cherché toute une journée dans les rochers, et le dernier soir elle m'a demandé s'il fallait attendre encore. Je lui ai dit de partir. Est-ce que j'ai eu tort ?",
+     "reponses": [
+      {
+       "texte": "Vous auriez dû les garder ici, je serais arrivé.",
+       "vers": "garder",
+       "choix": "suivre",
+       "si": ""
+      },
+      {
+       "texte": "Vous avez bien fait, ils avaient assez attendu.",
+       "vers": "partir",
+       "choix": "laisser",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "garder",
+     "texte": "C'est ce que le petit disait aussi. Ils sont entrés dans la Brume en suivant la corde, et un homme seul marche plus vite qu'une femme avec un enfant.",
+     "reponses": []
+    },
+    {
+     "id": "partir",
+     "texte": "Elle pleurait en s'en allant, mais elle marchait vite. Votre bol est encore sur la table, si vous voulez vous asseoir un peu.",
+     "reponses": []
+    },
+    {
+     "id": "retour",
+     "texte": "Vous pouvez repasser quand vous voudrez, la porte reste ouverte.",
+     "reponses": []
+    }
+   ]
+  },
+  {
+   "id": "forgeron",
+   "qui": "Le jeune forgeron",
+   "invite": "Parler au forgeron",
+   "debut": "accueil",
+   "retour": "retour",
+   "repliques": [
+    {
+     "id": "accueil",
+     "texte": "Parlez doucement, s'il vous plaît. Je crois qu'il entend encore.",
+     "reponses": [
+      {
+       "texte": "Qui est-ce qui entend ?",
+       "vers": "dieu",
+       "choix": "",
+       "si": ""
+      },
+      {
+       "texte": "Tu es resté ici tout seul ?",
+       "vers": "seul",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "dieu",
+     "texte": "Celui dans lequel nous sommes assis. Il a gardé les yeux ouverts pendant les trois jours où on lui ouvrait la poitrine. C'est moi qui tenais la lampe.",
+     "reponses": [
+      {
+       "texte": "Et tu es resté avec lui.",
+       "vers": "seul",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "seul",
+     "texte": "Les maîtres m'ont laissé de l'eau et des vivres, et ils ont dit qu'on viendrait s'enquérir de moi. J'ai fini les vivres avant la neige. Depuis je n'ai plus faim, alors je lui tiens compagnie.",
+     "reponses": [
+      {
+       "texte": "Tu pourrais redescendre avec moi.",
+       "vers": "descendre",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "descendre",
+     "texte": "J'ai eu honte de ce qu'on emportait, c'est pour ça que je ne les ai pas suivis. Si je m'en vais maintenant, il n'y aura plus personne auprès de lui.",
+     "reponses": [
+      {
+       "texte": "Tu es resté plus longtemps que tous les autres. Viens.",
+       "vers": "emmener",
+       "choix": "emmener",
+       "si": ""
+      },
+      {
+       "texte": "Alors reste, il ne faut pas qu'il soit seul.",
+       "vers": "laisser",
+       "choix": "laisser",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "emmener",
+     "texte": "Je vais lui dire au revoir et je vous rattraperai sur la route. Marchez devant.",
+     "reponses": []
+    },
+    {
+     "id": "laisser",
+     "texte": "Merci. Vous êtes le premier qui ne me dit pas de rentrer.",
+     "reponses": []
+    },
+    {
+     "id": "retour",
+     "texte": "Faites attention en descendant, la pierre glisse quand il pleut.",
+     "reponses": []
+    }
+   ]
+  },
+  {
+   "id": "bol",
+   "qui": "Le père",
+   "invite": "Parler à l'homme attablé",
+   "debut": "accueil",
+   "retour": "retour",
+   "repliques": [
+    {
+     "id": "accueil",
+     "texte": "Parlez bas, les enfants dorment derrière.",
+     "reponses": [
+      {
+       "texte": "Vous attendez quelqu'un ?",
+       "vers": "attend",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "attend",
+     "texte": "J'attends la soupe. Ma femme m'a servi le premier soir, et depuis elle dit qu'il n'y en a plus. Je reste quand même, j'aime bien les entendre respirer.",
+     "reponses": [
+      {
+       "texte": "Vous revenez tous les soirs ?",
+       "vers": "soirs",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "soirs",
+     "texte": "Tous les soirs. Les petits ne montent plus sur mes genoux, et les voisins voulaient mettre du sel au pas de la porte. Ma femme n'a pas voulu, à cause du froid. Est-ce que je leur fais peur ?",
+     "reponses": [
+      {
+       "texte": "Oui. Laissez-les dormir et venez avec moi.",
+       "vers": "emmener",
+       "choix": "emmener",
+       "si": ""
+      },
+      {
+       "texte": "Non, ils sont contents de vous avoir.",
+       "vers": "laisser",
+       "choix": "laisser",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "emmener",
+     "texte": "C'est ce que je me disais. Je remets le bol à sa place, pour qu'ils ne sachent pas que je suis venu, et je vous suis.",
+     "reponses": []
+    },
+    {
+     "id": "laisser",
+     "texte": "Alors je reste. Comme ça je serai là quand ils se réveilleront.",
+     "reponses": []
+    },
+    {
+     "id": "retour",
+     "texte": "Ne faites pas de bruit en sortant.",
+     "reponses": []
+    }
+   ]
+  },
+  {
+   "id": "passeur",
+   "qui": "Le Passeur",
+   "invite": "Parler au Passeur",
+   "debut": "accueil",
+   "retour": "retour",
+   "repliques": [
+    {
+     "id": "accueil",
+     "texte": "Approchez, que je touche votre front. Vous êtes froid, c'est très bien, vous pouvez passer à droite.",
+     "reponses": [
+      {
+       "texte": "Qu'est-ce qu'il y a, à droite ?",
+       "vers": "droite",
+       "choix": "",
+       "si": ""
+      },
+      {
+       "texte": "La porte est fermée.",
+       "vers": "ferme",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "droite",
+     "texte": "La porte de la Litanie. On m'a dit d'y envoyer ceux qui n'ont pas de fièvre, et de continuer même quand elle serait close.",
+     "reponses": [
+      {
+       "texte": "Elle est close, je l'ai vue.",
+       "vers": "ferme",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "ferme",
+     "texte": "Je le sais depuis le troisième jour. J'ai continué parce qu'ils restaient calmes tant que je touchais des fronts. Les mères me baisaient les mains.",
+     "reponses": [
+      {
+       "texte": "Ma femme était dans cette foule, avec mon fils.",
+       "vers": "famille",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "famille",
+     "texte": "Alors je les ai envoyés à droite, comme tout le monde. Si je m'arrête, je vais revoir tous les visages. Qu'est-ce que vous voulez que je fasse ?",
+     "reponses": [
+      {
+       "texte": "Arrêtez-vous, et venez avec ceux que vous avez trompés.",
+       "vers": "emmener",
+       "choix": "emmener",
+       "si": ""
+      },
+      {
+       "texte": "Restez devant votre porte. Je ne vous pardonne pas.",
+       "vers": "laisser",
+       "choix": "laisser",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "emmener",
+     "texte": "Je n'ai plus rien à leur rendre, mais je viendrai. Passez devant, je marcherai derrière tout le monde.",
+     "reponses": []
+    },
+    {
+     "id": "laisser",
+     "texte": "Je ne vous le demandais pas. Passez à droite, s'il vous plaît.",
+     "reponses": []
+    },
+    {
+     "id": "retour",
+     "texte": "Approchez, que je touche votre front.",
+     "reponses": []
+    }
+   ]
+  },
+  {
+   "id": "primas",
+   "qui": "Le Primas",
+   "invite": "Parler au vieil homme",
+   "debut": "accueil",
+   "retour": "retour",
+   "repliques": [
+    {
+     "id": "accueil",
+     "texte": "Vous avez mis longtemps à monter. Est-ce qu'on vous envoie pour me porter dehors ?",
+     "reponses": [
+      {
+       "texte": "Qui êtes-vous ?",
+       "vers": "qui",
+       "choix": "",
+       "si": ""
+      },
+      {
+       "texte": "C'est vous qui avez fait fermer la porte.",
+       "vers": "porte",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "qui",
+     "texte": "J'étais le Primas. J'ai appelé les gens de toutes les campagnes pour chanter, et quand ils sont arrivés, j'ai fait fermer la porte.",
+     "reponses": [
+      {
+       "texte": "Et vous les avez laissés dehors.",
+       "vers": "porte",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "porte",
+     "texte": "Ils ont chanté neuf nuits sous mes fenêtres, et j'ai défendu qu'on leur réponde. Je n'ai pas dormi une seule de ces nuits, et je n'ai pas ouvert non plus.",
+     "reponses": [
+      {
+       "texte": "Ma femme et mon fils étaient en bas.",
+       "vers": "bas",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "bas",
+     "texte": "Alors c'est à vous de dire ce qu'on fait de moi. J'ai demandé par écrit qu'on me porte dehors, auprès d'eux, et personne n'est venu.",
+     "reponses": [
+      {
+       "texte": "Je vais vous porter.",
+       "vers": "porter",
+       "choix": "porter",
+       "si": ""
+      },
+      {
+       "texte": "Levez-vous, et marchez avec eux.",
+       "vers": "file",
+       "choix": "file",
+       "si": ""
+      },
+      {
+       "texte": "Restez où vous êtes.",
+       "vers": "laisser",
+       "choix": "laisser",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "porter",
+     "texte": "Posez-moi là où il y en aura d'autres, et ne dites rien sur moi, ni en bien ni en mal.",
+     "reponses": []
+    },
+    {
+     "id": "file",
+     "texte": "Jusqu'à la porte, et puis encore depuis le début. Je les ai regardés faire tous les soirs. Je prendrai la dernière place.",
+     "reponses": []
+    },
+    {
+     "id": "laisser",
+     "texte": "C'est ce que j'aurais fait. Fermez en sortant, s'il vous plaît.",
+     "reponses": []
+    },
+    {
+     "id": "retour",
+     "texte": "Vous avez dit ce que vous aviez à me dire.",
+     "reponses": []
+    }
+   ]
+  },
+  {
+   "id": "souche",
+   "qui": "La vieille femme",
+   "invite": "Parler à la vieille femme",
+   "debut": "accueil",
+   "retour": "retour",
+   "repliques": [
+    {
+     "id": "accueil",
+     "texte": "Te voilà, Josse. Arrête-toi une minute, tu as assez marché.",
+     "reponses": [
+      {
+       "texte": "Vous connaissez mon nom ?",
+       "vers": "nom",
+       "choix": "",
+       "si": ""
+      },
+      {
+       "texte": "Où sont-ils ?",
+       "vers": "partis",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "nom",
+     "texte": "Je t'ai vu naître. C'est moi qui gardais ton petit le jour où ta femme t'a cherché dans les rochers, et il m'a parlé de toi tout l'hiver.",
+     "reponses": [
+      {
+       "texte": "Où sont-ils ?",
+       "vers": "partis",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "partis",
+     "texte": "À la Souche. Ils ont pris cette piste au printemps, tous les deux, et ils allaient bien. Moi, je n'ai pas passé l'hiver, alors je suis sortie après eux.",
+     "reponses": [
+      {
+       "texte": "Je peux encore les rattraper.",
+       "vers": "mort",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "mort",
+     "texte": "Tu es mort, Josse. La fièvre t'a pris au pied du pic, et on t'a trouvé assis face à la route. Ta femme le sait. Elle ne l'a pas dit au petit.",
+     "reponses": [
+      {
+       "texte": "Pourtant il m'a pris la main.",
+       "vers": "main",
+       "choix": "",
+       "si": ""
+      },
+      {
+       "texte": "Je crois que je le savais.",
+       "vers": "main",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "main",
+     "texte": "Une nuit, devant le rempart, tu as ralenti pour marcher à son pas. Ta femme me l'a raconté dix fois. On dit que les morts ne reconnaissent personne, et elle n'a jamais voulu le croire.",
+     "reponses": [
+      {
+       "texte": "Qu'est-ce que je dois faire ?",
+       "vers": "question",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "question",
+     "texte": "Je ne peux pas te le dire. Ils sont chez vous, ils vivent, et toi tu es arrivé jusqu'ici.",
+     "reponses": [
+      {
+       "texte": "Je rentre à la maison.",
+       "vers": "rentrer",
+       "choix": "rentrer",
+       "si": ""
+      },
+      {
+       "texte": "Je vais les laisser vivre, et me coucher ici.",
+       "vers": "coucher",
+       "choix": "coucher",
+       "si": "dit"
+      },
+      {
+       "texte": "Il en reste d'autres sur la route. J'y retourne.",
+       "vers": "retourner",
+       "choix": "retourner",
+       "si": "reste"
+      }
+     ]
+    },
+    {
+     "id": "rentrer",
+     "texte": "Alors va, et si le petit te voit arriver, ralentis un peu.",
+     "reponses": []
+    },
+    {
+     "id": "coucher",
+     "texte": "Couche-toi, le blé est haut et il n'y a pas de vent. Je reste à côté de toi.",
+     "reponses": []
+    },
+    {
+     "id": "retourner",
+     "texte": "Ils ne te suivront pas tous. Tu me trouveras ici quand tu reviendras.",
+     "reponses": []
+    },
+    {
+     "id": "retour",
+     "texte": "Va, Josse, la piste est droite jusque chez vous.",
+     "reponses": []
+    }
+   ]
+  }
+ ]
+}

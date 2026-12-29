@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: papier
+  m_Shader: {fileID: 4800000, guid: b27f4898bfd91ed41a5a3af8e5aaad68, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _CUIT_ON
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 23f363ffe71baf44497cdb6df156b10c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Masque:
+        m_Texture: {fileID: 2800000, guid: 647c991efe989a540b5a04880e874db9, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Normale:
+        m_Texture: {fileID: 2800000, guid: 38b7a170ff51cc54ea32fa2ac6e322f3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Cendre: 0
+    - _Cuit: 1
+    - _Face: 2
+    - _Gris: 0
+    - _HDRP: 0
+    - _Lisere: 0.3
+    - _Macro: 0
+    - _Metal: 0
+    - _Rebond: 0.7
+    - _Relief: 0.6
+    - _Rouille: 0
+    - _Rugosite: 1
+    - _Sang: 0
+    - _Souffle: 0
+    - _Terre: 0
+    m_Colors:
+    - _Teinte: {r: 1.23, g: 1.25, b: 1.31, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

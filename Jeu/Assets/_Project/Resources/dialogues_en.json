@@ -1,0 +1,542 @@
+{
+ "dialogues": [
+  {
+   "id": "soeur",
+   "qui": "The Sister",
+   "invite": "Speak to the sister",
+   "debut": "accueil",
+   "retour": "retour",
+   "repliques": [
+    {
+     "id": "accueil",
+     "texte": "Come closer, there is some water left, but it's no longer very fresh.",
+     "reponses": [
+      {
+       "texte": "I'm looking for a woman and a little boy.",
+       "vers": "famille",
+       "choix": "",
+       "si": ""
+      },
+      {
+       "texte": "Are you all alone here?",
+       "vers": "seule",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "seule",
+     "texte": "There was another sister, who rang in the morning, and I don't hear her any more. I sat down for a moment to catch my breath, and I do believe I never got up again.",
+     "reponses": [
+      {
+       "texte": "I'm looking for a woman and a little boy.",
+       "vers": "famille",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "famille",
+     "texte": "There was one who came from the Stump, with a little one who wouldn't let go of her skirt. They waited two days for the father, he was supposed to be just behind them. At every meal, the little one kept his bowl for him.",
+     "reponses": [
+      {
+       "texte": "I'm the one they were waiting for.",
+       "vers": "pere",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "pere",
+     "texte": "So it was you. She looked for you a whole day among the rocks, and on the last evening she asked me if she should wait any longer. I told her to go. Was I wrong?",
+     "reponses": [
+      {
+       "texte": "You should have kept them here, I would have come.",
+       "vers": "garder",
+       "choix": "suivre",
+       "si": ""
+      },
+      {
+       "texte": "You did right, they had waited long enough.",
+       "vers": "partir",
+       "choix": "laisser",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "garder",
+     "texte": "That's what the little one said too. They went into the Mist, following the rope, and a man alone walks faster than a woman with a child.",
+     "reponses": []
+    },
+    {
+     "id": "partir",
+     "texte": "She was crying when she left, but she walked fast. Your bowl is still on the table, if you'd like to sit down for a while.",
+     "reponses": []
+    },
+    {
+     "id": "retour",
+     "texte": "You can come by again whenever you like, the door stays open.",
+     "reponses": []
+    }
+   ]
+  },
+  {
+   "id": "forgeron",
+   "qui": "The Young Smith",
+   "invite": "Speak to the smith",
+   "debut": "accueil",
+   "retour": "retour",
+   "repliques": [
+    {
+     "id": "accueil",
+     "texte": "Speak softly, please. I think he can still hear.",
+     "reponses": [
+      {
+       "texte": "Who can hear?",
+       "vers": "dieu",
+       "choix": "",
+       "si": ""
+      },
+      {
+       "texte": "You stayed here all alone?",
+       "vers": "seul",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "dieu",
+     "texte": "The one we're sitting in. He kept his eyes open for the three days it took to open his chest. I was the one holding the lamp.",
+     "reponses": [
+      {
+       "texte": "And you stayed with him.",
+       "vers": "seul",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "seul",
+     "texte": "The masters left me water and food, and they said someone would come and ask after me. I finished the food before the snow. I haven't been hungry since, so I keep him company.",
+     "reponses": [
+      {
+       "texte": "You could come back down with me.",
+       "vers": "descendre",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "descendre",
+     "texte": "I was ashamed of what they were carrying off, that's why I didn't follow them. If I leave now, there will be no one left beside him.",
+     "reponses": [
+      {
+       "texte": "You stayed longer than all the others. Come.",
+       "vers": "emmener",
+       "choix": "emmener",
+       "si": ""
+      },
+      {
+       "texte": "Then stay, he shouldn't be alone.",
+       "vers": "laisser",
+       "choix": "laisser",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "emmener",
+     "texte": "I'll say goodbye to him and catch up with you on the road. Go on ahead.",
+     "reponses": []
+    },
+    {
+     "id": "laisser",
+     "texte": "Thank you. You're the first who hasn't told me to go home.",
+     "reponses": []
+    },
+    {
+     "id": "retour",
+     "texte": "Take care going down, the stone is slippery when it rains.",
+     "reponses": []
+    }
+   ]
+  },
+  {
+   "id": "bol",
+   "qui": "The Father",
+   "invite": "Speak to the man at the table",
+   "debut": "accueil",
+   "retour": "retour",
+   "repliques": [
+    {
+     "id": "accueil",
+     "texte": "Keep your voice down, the children are asleep in the back.",
+     "reponses": [
+      {
+       "texte": "Are you waiting for someone?",
+       "vers": "attend",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "attend",
+     "texte": "I'm waiting for the soup. My wife served me the first evening, and since then she says there is none left. I stay all the same, I like to hear them breathing.",
+     "reponses": [
+      {
+       "texte": "Do you come back every evening?",
+       "vers": "soirs",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "soirs",
+     "texte": "Every evening. The little ones don't climb on my knees any more, and the neighbours wanted to put salt on the doorstep. My wife wouldn't have it, because of the cold. Do I frighten them?",
+     "reponses": [
+      {
+       "texte": "Yes. Let them sleep and come with me.",
+       "vers": "emmener",
+       "choix": "emmener",
+       "si": ""
+      },
+      {
+       "texte": "No, they're glad to have you.",
+       "vers": "laisser",
+       "choix": "laisser",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "emmener",
+     "texte": "That's what I was thinking. I'll put the bowl back in its place, so they won't know I came, and I'll follow you.",
+     "reponses": []
+    },
+    {
+     "id": "laisser",
+     "texte": "Then I'll stay. That way I'll be here when they wake up.",
+     "reponses": []
+    },
+    {
+     "id": "retour",
+     "texte": "Don't make any noise on your way out.",
+     "reponses": []
+    }
+   ]
+  },
+  {
+   "id": "passeur",
+   "qui": "The Ferryman",
+   "invite": "Speak to the Ferryman",
+   "debut": "accueil",
+   "retour": "retour",
+   "repliques": [
+    {
+     "id": "accueil",
+     "texte": "Come closer, let me touch your forehead. You're cold, that's very good, you may go to the right.",
+     "reponses": [
+      {
+       "texte": "What is there, on the right?",
+       "vers": "droite",
+       "choix": "",
+       "si": ""
+      },
+      {
+       "texte": "The gate is closed.",
+       "vers": "ferme",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "droite",
+     "texte": "The gate of the Litany. I was told to send there those who have no fever, and to go on doing it even once it was closed.",
+     "reponses": [
+      {
+       "texte": "It is closed, I've seen it.",
+       "vers": "ferme",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "ferme",
+     "texte": "I've known that since the third day. I went on because they stayed calm as long as I was touching foreheads. The mothers kissed my hands.",
+     "reponses": [
+      {
+       "texte": "My wife was in that crowd, with my son.",
+       "vers": "famille",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "famille",
+     "texte": "Then I sent them to the right, like everyone else. If I stop, I'll see all the faces again. What do you want me to do?",
+     "reponses": [
+      {
+       "texte": "Stop, and come with the people you deceived.",
+       "vers": "emmener",
+       "choix": "emmener",
+       "si": ""
+      },
+      {
+       "texte": "Stay in front of your gate. I don't forgive you.",
+       "vers": "laisser",
+       "choix": "laisser",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "emmener",
+     "texte": "I have nothing left to give back to them, but I'll come. You go first, I'll walk behind everyone.",
+     "reponses": []
+    },
+    {
+     "id": "laisser",
+     "texte": "I wasn't asking you to. Go to the right, please.",
+     "reponses": []
+    },
+    {
+     "id": "retour",
+     "texte": "Come closer, let me touch your forehead.",
+     "reponses": []
+    }
+   ]
+  },
+  {
+   "id": "primas",
+   "qui": "The Primas",
+   "invite": "Speak to the old man",
+   "debut": "accueil",
+   "retour": "retour",
+   "repliques": [
+    {
+     "id": "accueil",
+     "texte": "You took a long time to come up. Have you been sent to carry me outside?",
+     "reponses": [
+      {
+       "texte": "Who are you?",
+       "vers": "qui",
+       "choix": "",
+       "si": ""
+      },
+      {
+       "texte": "You're the one who had the gate closed.",
+       "vers": "porte",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "qui",
+     "texte": "I was the Primas. I called people from every part of the country to sing, and when they arrived, I had the gate closed.",
+     "reponses": [
+      {
+       "texte": "And you left them outside.",
+       "vers": "porte",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "porte",
+     "texte": "They sang for nine nights beneath my windows, and I forbade anyone to answer them. I did not sleep on a single one of those nights, and I did not open either.",
+     "reponses": [
+      {
+       "texte": "My wife and my son were down there.",
+       "vers": "bas",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "bas",
+     "texte": "Then it is for you to say what is done with me. I asked in writing to be carried outside, among them, and no one came.",
+     "reponses": [
+      {
+       "texte": "I'll carry you.",
+       "vers": "porter",
+       "choix": "porter",
+       "si": ""
+      },
+      {
+       "texte": "Get up, and walk with them.",
+       "vers": "file",
+       "choix": "file",
+       "si": ""
+      },
+      {
+       "texte": "Stay where you are.",
+       "vers": "laisser",
+       "choix": "laisser",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "porter",
+     "texte": "Put me down where there are others, and say nothing over me, neither good nor bad.",
+     "reponses": []
+    },
+    {
+     "id": "file",
+     "texte": "As far as the gate, and then again from the beginning. I watched them do it every evening. I will take the last place.",
+     "reponses": []
+    },
+    {
+     "id": "laisser",
+     "texte": "It is what I would have done. Close the door as you leave, please.",
+     "reponses": []
+    },
+    {
+     "id": "retour",
+     "texte": "You have said what you had to say to me.",
+     "reponses": []
+    }
+   ]
+  },
+  {
+   "id": "souche",
+   "qui": "The Old Woman",
+   "invite": "Speak to the old woman",
+   "debut": "accueil",
+   "retour": "retour",
+   "repliques": [
+    {
+     "id": "accueil",
+     "texte": "There you are, Josse. Stop a minute, you've walked enough.",
+     "reponses": [
+      {
+       "texte": "You know my name?",
+       "vers": "nom",
+       "choix": "",
+       "si": ""
+      },
+      {
+       "texte": "Where are they?",
+       "vers": "partis",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "nom",
+     "texte": "I saw you born. I was the one minding your little boy the day your wife looked for you among the rocks, and he talked to me about you all winter.",
+     "reponses": [
+      {
+       "texte": "Where are they?",
+       "vers": "partis",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "partis",
+     "texte": "At the Stump. They took this track in the spring, the two of them, and they were well. As for me, I didn't last the winter, so I came out after them.",
+     "reponses": [
+      {
+       "texte": "I can still catch up with them.",
+       "vers": "mort",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "mort",
+     "texte": "You're dead, Josse. The fever took you at the foot of the peak, and they found you sitting facing the road. Your wife knows. She hasn't told the little one.",
+     "reponses": [
+      {
+       "texte": "But he took my hand.",
+       "vers": "main",
+       "choix": "",
+       "si": ""
+      },
+      {
+       "texte": "I think I knew.",
+       "vers": "main",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "main",
+     "texte": "One night, in front of the rampart, you slowed down to walk at his pace. Your wife told me about it ten times. They say the dead don't know anyone, and she never would believe it.",
+     "reponses": [
+      {
+       "texte": "What should I do?",
+       "vers": "question",
+       "choix": "",
+       "si": ""
+      }
+     ]
+    },
+    {
+     "id": "question",
+     "texte": "I can't tell you that. They're at home, they're alive, and you, you've come this far.",
+     "reponses": [
+      {
+       "texte": "I'm going home.",
+       "vers": "rentrer",
+       "choix": "rentrer",
+       "si": ""
+      },
+      {
+       "texte": "I'll let them live, and lie down here.",
+       "vers": "coucher",
+       "choix": "coucher",
+       "si": "dit"
+      },
+      {
+       "texte": "There are others left on the road. I'm going back.",
+       "vers": "retourner",
+       "choix": "retourner",
+       "si": "reste"
+      }
+     ]
+    },
+    {
+     "id": "rentrer",
+     "texte": "Go on, then, and if the little one sees you coming, slow down a bit.",
+     "reponses": []
+    },
+    {
+     "id": "coucher",
+     "texte": "Lie down, the wheat is high and there is no wind. I'll stay here beside you.",
+     "reponses": []
+    },
+    {
+     "id": "retourner",
+     "texte": "They won't all follow you. You'll find me here when you come back.",
+     "reponses": []
+    },
+    {
+     "id": "retour",
+     "texte": "Go on, Josse, the track runs straight to your door.",
+     "reponses": []
+    }
+   ]
+  }
+ ]
+}
