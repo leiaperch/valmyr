@@ -1,0 +1,1 @@
+BLENDER_USER_RESOURCES="C:/Users/leiap/Documents/Projets/Valmyr/Jeu/Source/blender_user" "/c/Program Files/Blender Foundation/Blender 5.1/blender.exe" -b --factory-startup -P apercu.py -- "$@" 2>&1 | grep -E "Error|error|line " 
