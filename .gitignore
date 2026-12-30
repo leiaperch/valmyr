@@ -37,5 +37,17 @@ __pycache__/
 *.cuit.vmsh
 *.reference.vmsh
 
-# Essais de cuisson
-Jeu/Source/decor/sortie/*_essai/
+# Décors intermédiaires écrits par Source/decor
+/Jeu/Source/decor/sortie/
+
+# Notes de travail
+/HANDOFF.md
+/MONDE.md
+/Captures/
+
+# Modèles de départ, non redistribués
+/Jeu/Assets/_Project/Art/Animations/
+/Jeu/Assets/_Project/Art/Animations.meta
+/Jeu/Assets/_Project/Art/Morts/Sources/
+/Jeu/Assets/_Project/Art/Morts/Sources.meta
+/Jeu/Source/modeles_depart/

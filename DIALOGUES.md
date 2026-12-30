@@ -4,14 +4,14 @@ Source des conversations du jeu. `Jeu/Source/dialogues.py` en tire `Resources/di
 
 ## Règle des fins
 
-**Choisi par Léïa le 27/12/2026 :** des conversations avec quelques morts, des choix, et plusieurs fins qui dépendent à la fois de la famille, des autres morts et du Primas. La règle ci-dessous et la voix de la sœur sont validées par elle le même jour.
+Des conversations avec quelques morts, des choix, et plusieurs fins qui dépendent à la fois de la famille, des autres morts et du Primas.
 
 La famille décide où va Josse, les morts qu'il a convaincus l'accompagnent, et le Primas est le grand choix du voyage.
 
 | Rencontre | Lieu | Ce qu'on y décide | État |
 |---|---|---|---|
 | Le jeune forgeron resté auprès du dieu | Pic | l'emmener ou le laisser | écrite |
-| La sœur qui a vu partir la famille | Abbaye | suivre la famille ou la laisser vivre | écrite, voix validée |
+| La sœur qui a vu partir la famille | Abbaye | suivre la famille ou la laisser vivre | écrite |
 | Le père qui revient devant son bol | Faubourgs | l'emmener ou le laisser | écrite |
 | Le Passeur qui comptait ceux qui n'entraient pas | Cimetière | l'emmener ou le laisser | écrite |
 | Le Primas | Mechanarium | le porter dehors, le laisser, ou le remettre dans la file | écrite |
@@ -19,7 +19,7 @@ La famille décide où va Josse, les morts qu'il a convaincus l'accompagnent, et
 
 La vieille femme connaît la famille. Elle appelle Josse par son nom et lui dit qu'il est mort, ce que personne n'a fait avant elle. Les réponses possibles dépendent du voyage :
 
-1. **Rentrer chez lui**, toujours possible : il prend la piste de la Souche. C'est la fin validée par Léïa.
+1. **Rentrer chez lui**, toujours possible : il prend la piste de la Souche.
 2. **Les laisser tranquilles**, s'il l'a déjà dit une fois en route (à la sœur, ou au père attablé qui fait peur à ses enfants ; condition `dit`) : il se couche dans le blé qui a poussé, et la piste continue sans lui.
 3. **Retourner chercher les autres**, s'il a laissé au moins un mort derrière lui (forgeron, père, Passeur, ou Primas laissé ou remis dans la file ; condition `reste`) : il reprend la route avec la file, et on revient à l'auberge. Ceux qui l'ont déjà suivi ne sont plus à leur place, les autres peuvent encore être convaincus.
 
