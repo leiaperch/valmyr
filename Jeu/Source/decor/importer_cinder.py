@@ -1,9 +1,9 @@
 """Pieces de Cinder Reach (lecture seule) vers un .npz : coins de triangles et uv, un niveau de detail par piece.
 blender -b --factory-startup -P importer_cinder.py -- sortie.npz"""
-import sys
+import os, sys
 import bpy
 import numpy as np
-C = 'C:/Users/leiap/Documents/Projets/Valmyr/Jeu/Source/decor/cinder/'
+C = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cinder/')
 COLOSSE = ['Helm', 'Gorget', 'Pauldron', 'Rerebrace', 'Arm', 'Forearm', 'Fist', 'Belt', 'Mail', 'Leg', 'LegRight']
 OBJETS = {'StallMerchant': 1, 'PropStallEmpty': 1, 'PropBarrels': 1, 'PropBrazier': 1, 'PropBanner': 1, 'PropKnight': 1}
 R = {}
